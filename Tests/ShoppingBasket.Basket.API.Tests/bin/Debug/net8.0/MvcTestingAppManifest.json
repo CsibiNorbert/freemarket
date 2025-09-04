@@ -1,0 +1,6 @@
+{
+  "ShoppingBasket.Basket.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\cibi_\\Desktop\\freemarket\\Microservices\\Services\\ShoppingBasket.Basket.API",
+  "ShoppingBasket.Shared.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\cibi_\\Desktop\\freemarket\\Microservices\\Shared\\ShoppingBasket.Shared.Contracts",
+  "ShoppingBasket.Shared.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\cibi_\\Desktop\\freemarket\\Microservices\\Shared\\ShoppingBasket.Shared.Domain",
+  "ShoppingBasket.Shared.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Users\\cibi_\\Desktop\\freemarket\\Microservices\\Shared\\ShoppingBasket.Shared.Infrastructure"
+}

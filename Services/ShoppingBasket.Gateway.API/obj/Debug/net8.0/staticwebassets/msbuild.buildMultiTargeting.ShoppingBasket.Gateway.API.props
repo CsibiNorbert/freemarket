@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\ShoppingBasket.Gateway.API.props" />
+</Project>

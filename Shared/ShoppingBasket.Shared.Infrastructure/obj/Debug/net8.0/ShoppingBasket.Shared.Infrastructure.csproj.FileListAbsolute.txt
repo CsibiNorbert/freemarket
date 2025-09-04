@@ -1,0 +1,15 @@
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Infrastructure\obj\Debug\net8.0\ShoppingBasket.Shared.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Infrastructure\obj\Debug\net8.0\ShoppingBasket.Shared.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Infrastructure\obj\Debug\net8.0\ShoppingBasket.Shared.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Infrastructure\obj\Debug\net8.0\ShoppingBasket.Shared.Infrastructure.AssemblyInfo.cs
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Infrastructure\obj\Debug\net8.0\ShoppingBasket.Shared.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Infrastructure\bin\Debug\net8.0\ShoppingBasket.Shared.Infrastructure.deps.json
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Infrastructure\bin\Debug\net8.0\ShoppingBasket.Shared.Infrastructure.dll
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Infrastructure\bin\Debug\net8.0\ShoppingBasket.Shared.Infrastructure.pdb
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Infrastructure\obj\Debug\net8.0\ShoppingBasket.Shared.Infrastructure.dll
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Infrastructure\obj\Debug\net8.0\refint\ShoppingBasket.Shared.Infrastructure.dll
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Infrastructure\obj\Debug\net8.0\ShoppingBasket.Shared.Infrastructure.pdb
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Infrastructure\obj\Debug\net8.0\ref\ShoppingBasket.Shared.Infrastructure.dll
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Infrastructure\bin\Debug\net8.0\ShoppingBasket.Shared.Domain.dll
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Infrastructure\bin\Debug\net8.0\ShoppingBasket.Shared.Domain.pdb
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Infrastructure\obj\Debug\net8.0\ShoppingBasket.Shared.Infrastructure.csproj.CopyComplete

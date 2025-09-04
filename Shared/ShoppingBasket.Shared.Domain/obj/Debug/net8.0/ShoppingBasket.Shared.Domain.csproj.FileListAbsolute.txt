@@ -1,0 +1,11 @@
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Domain\bin\Debug\net8.0\ShoppingBasket.Shared.Domain.deps.json
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Domain\bin\Debug\net8.0\ShoppingBasket.Shared.Domain.dll
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Domain\bin\Debug\net8.0\ShoppingBasket.Shared.Domain.pdb
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Domain\obj\Debug\net8.0\ShoppingBasket.Shared.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Domain\obj\Debug\net8.0\ShoppingBasket.Shared.Domain.AssemblyInfoInputs.cache
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Domain\obj\Debug\net8.0\ShoppingBasket.Shared.Domain.AssemblyInfo.cs
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Domain\obj\Debug\net8.0\ShoppingBasket.Shared.Domain.csproj.CoreCompileInputs.cache
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Domain\obj\Debug\net8.0\ShoppingBasket.Shared.Domain.dll
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Domain\obj\Debug\net8.0\refint\ShoppingBasket.Shared.Domain.dll
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Domain\obj\Debug\net8.0\ShoppingBasket.Shared.Domain.pdb
+C:\Users\cibi_\Desktop\freemarket\Microservices\Shared\ShoppingBasket.Shared.Domain\obj\Debug\net8.0\ref\ShoppingBasket.Shared.Domain.dll
